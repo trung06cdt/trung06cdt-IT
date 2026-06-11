@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..950;1,400..950&family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Times New Roman", "Playfair Display", Times, Georgia, serif;
+  --font-sans: "Times New Roman", "Inter", -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Force Times New Roman globally to address user font-error warnings */
+*, *::before, *::after, input, button, select, textarea {
+  font-family: "Times New Roman", Georgia, Times, "TimesNewRoman", serif !important;
+}
+
+body {
+  background-color: #fdfaf6; /* Classic cream color */
+  background-image: 
+    radial-gradient(circle at 100% 120%, rgba(217, 34, 34, 0.09) 0%, transparent 55%),
+    radial-gradient(circle at 0% -20%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+  background-attachment: fixed;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+/* Red-gold assembly style gradients */
+.bg-assembly-header {
+  background: linear-gradient(to right, #b91c1c, #d92222, #991b1b);
+}
+
+.bg-gold-star-pattern {
+  background-image: radial-gradient(circle, rgba(245, 158, 11, 0.3) 1px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 0.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-fast {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .4; }
+}
